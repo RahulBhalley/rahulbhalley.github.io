@@ -1,6 +1,6 @@
 # Privacy Policy — Zen
 
-**Last Updated:** February 4, 2026
+**Last Updated:** December 10, 2026
 
 ## Introduction
 At **Zen**, we respect your privacy. This Privacy Policy explains what information is collected, how it’s used, and the choices you have when using the Zen app.
@@ -9,7 +9,8 @@ At **Zen**, we respect your privacy. This Privacy Policy explains what informati
 - **Core features work offline**, but some features (like **rewarded ads** and **analytics**) require an internet connection.
 - We **do not require accounts** and we do not ask for your email or phone number to use the app.
 - If you enable **Apple Health** integration, Zen can **save and read** certain Health data (with your permission).
-- We use **third-party services** for **rewarded ads** (Google AdMob) and **app analytics** (Firebase Analytics).
+- We use **third-party services** for **rewarded ads** (Google AdMob), **app analytics** (Firebase Analytics) and **measuring our own advertising** (Google Ads and Meta, i.e. Facebook and Instagram).
+- Zen is now called **Grove** in the app and on the App Store.
 
 ## Information We Collect
 
@@ -49,16 +50,28 @@ To understand app usage and improve the experience, the app uses **Firebase Anal
 - Device and app information
 - Performance/diagnostic data related to app stability and usage patterns
 
+#### Measuring Our Own Ads (Google Ads and Meta)
+
+We advertise the app on Google and on Meta (Facebook and Instagram). To learn whether an ad led to someone using the app:
+
+- **Google:** installs, free-trial starts and purchases recorded by Firebase Analytics are linked to our Google Ads account. Ad personalization from this analytics data is turned off.
+- **Meta:** in versions of the app that include Meta's SDK, we send only that the app was opened, that a free trial started and that a subscription was bought, together with device and app information the SDK collects.
+- We **never** send Google or Meta your moods, goals, journal entries, Apple Health data or the exercises and articles you use for advertising.
+- Your device's **advertising identifier** is used only if you allow tracking when iOS asks. You can change this at any time in iOS Settings > Privacy & Security > Tracking.
+
+See [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/) and [Google's Privacy Policy](https://policies.google.com/privacy).
+
 ## How We Use Information
 We use information to:
 - Provide app functionality (sessions, reminders, unlocking content)
 - Save optional entries to Apple Health (only if you enable it)
 - Measure usage and improve features (analytics)
 - Provide and measure rewarded ads (ads)
+- Measure our own advertising (installs, trials and purchases)
 
 ## Sharing of Information
 - We **do not sell** your personal information.
-- We share information **only as needed** with service providers used by the app (for example, Google AdMob and Firebase) to deliver ads and analytics functionality.
+- We share information **only as needed** with service providers used by the app: Google (AdMob, Firebase, Google Ads) for ads, analytics and ad measurement, and Meta for ad measurement. For ad measurement this may count as "tracking" under Apple's rules.
 
 ## Permissions the App May Request
 Depending on your choices, Zen may request:
