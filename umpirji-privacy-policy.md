@@ -15,6 +15,7 @@ Umpirji is an iPhone app by Rahul Bhalley that keeps the score in badminton, pic
 | What | Why | Where it stays, and for how long |
 |---|---|---|
 | Camera pictures | To follow the players and keep the score | Used on your iPhone as they arrive, and never uploaded. Up to a minute and a half of recent play is held for replays and removed as play goes on, when a question about the score is answered, or when the match closes |
+| Highlights: up to 5 short clips a match, without sound, only if you say yes before that match | To watch the best points again and share them | On your iPhone until you delete them or the app. They are not in Photos and are left out of iPhone backups. A clip leaves your iPhone only when you share it |
 | Names you type, scores and settings | To show the score and set up your next match | On your iPhone until you delete them. An iPhone backup may include them |
 | A video you choose | To find the score in it and add a scoreboard | A copy is used on your iPhone and removed when you close that screen. The finished video goes to Photos only if you save it |
 | Movement of the iPhone | To notice that it was knocked and needs aiming again | Used at once and not kept |
@@ -25,15 +26,15 @@ The app follows where people are in the picture. It does not recognise faces or 
 
 ## Filming other people
 
-The camera sees everybody on court. Please tell them before you start, and ask a parent or guardian before filming children.
+The camera sees everybody on court. Please tell them before you start, and ask a parent or guardian before filming children. The app asks before each match whether everybody is fine with highlights, and keeps none without a yes. If somebody in a clip wants it gone, please delete it.
 
 ## Sharing
 
-If you share a result or a video, it goes to the person or app you choose, under their privacy policy.
+If you share a result, a highlight or a video, it goes to the person or app you choose, under their privacy policy.
 
 ## Your choices
 
-- **Delete everything:** open "Privacy and help" in the app and tap "Delete names and settings", or delete the app. Videos you saved to Photos stay there until you delete them.
+- **Delete everything:** open "Privacy and help" in the app and tap "Delete names and settings", or delete the app. Highlights go with them; you can also delete each one by itself. Videos you saved to Photos stay there until you delete them.
 - **Withdraw permission:** switch off the camera or Photos for Umpirji in the iPhone's Settings. You can still score by tapping.
 
 ## Children
