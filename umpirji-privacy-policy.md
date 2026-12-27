@@ -20,9 +20,9 @@ Umpirji is an iPhone app by Rahul Bhalley that keeps the score in badminton, pic
 | A video you choose | To find the score in it and add a scoreboard | A copy is used on your iPhone and removed when you close that screen. The finished video goes to Photos only if you save it |
 | Movement of the iPhone | To notice that it was knocked and needs aiming again | Used at once and not kept |
 
-The app does not use the microphone. It cannot see your photo library: you hand it one video at a time.
+The app does not use the microphone. It cannot see your photo library: you hand it one video or picture at a time.
 
-The app follows where people are in the picture. It does not recognise faces or find out who anybody is.
+The app follows where people are in the picture. It does not recognise faces or find out who anybody is. If you put a photo on your player card, it looks for where the face is, on your iPhone, to cut you out.
 
 ## If you join
 
@@ -31,6 +31,7 @@ Joining is optional and only for people who are 18 or over. We then keep:
 | What | Why | Who sees it |
 |---|---|---|
 | Your name, area, main sport, card colour and the words you write about yourself | Your player card | Everybody who has joined |
+| A photo of you, if you add one to your card. Your iPhone cuts out the background first; the rest of the picture, and where and when it was taken, are not sent | To show you on your card, in lists and before a match | You choose: only your teams, or everybody who has joined. We look at it if somebody reports it |
 | Your choices about what others can see, and that you said you are 18 or over | To follow your choices and our age rule | Your choices are stored with your card; the age answer only you and we can see |
 | Your email address, the name on your Apple or Google account, and an account number | To sign you in and find your card again. With Apple you can hide your email | Only we and the sign-in service |
 | Your teams, tournaments, results, chat messages, whether you can play and what you bring | To play against other teams | Teams, results and ranks: everybody who has joined. Messages: the teams in that chat. What you bring: your own team |
@@ -40,13 +41,15 @@ Joining is optional and only for people who are 18 or over. We then keep:
 | What you write under "Tell us", your answers about the camera, your votes, and your phone model and app version if you leave that switch on | To fix problems and decide what to build | Only we. A wish shows how many voted, not who |
 | Technical details of signing in, such as the internet address, device and app details | To keep accounts safe and the services working | Google, as our service provider |
 
+**News from other people:** if you allow notifications, we keep an address for your phone, which kinds of news you want, your time zone and language. A notification travels through Google and Apple to your phone and carries its words: a team's name, a time and place, or the text of a chat message if you switched chat news on. The address goes when you sign out or delete your account.
+
 **Location:** only if you tap "Use my location once". Your iPhone and Apple's map service turn it into the name of your area. We keep that name, never the exact place. You can type your area instead.
 
 **Where it is kept:** we use Google Firebase. Player cards, teams, messages and clips are stored in Mumbai, India. Sign-in details are handled by Google in the United States. Apple or Google also handles your sign-in under its own privacy policy.
 
 **Map of teams:** to place a team on the map, the app sends the name of its area to Apple's map service, never your place.
 
-**How long:** until you delete your account. Your card, rank, feedback, votes, chat messages, "Well played" and the clips you sent are then removed at once. Results of tournaments stay for the other players. A clip that somebody else sent keeps the name you played under, until it is taken down. Our copy of a clip's film is deleted 30 days after it was sent, which may take a day or two longer. Its names, score and hearts stay until somebody takes the clip down. The record behind a clip's number names no person and is kept. Google may need up to 180 days to remove sign-in details from its backups.
+**How long:** until you delete your account. Your card, photo, rank, feedback, votes, chat messages, "Well played" and the clips you sent are then removed at once. Results of tournaments stay for the other players. A clip that somebody else sent keeps the name you played under, until it is taken down. Our copy of a clip's film is deleted 30 days after it was sent, which may take a day or two longer. Its names, score and hearts stay until somebody takes the clip down. The record behind a clip's number names no person and is kept. Google may need up to 180 days to remove sign-in details from its backups.
 
 ## If you help make the app better
 
@@ -79,6 +82,7 @@ If you share a result, a highlight or a video, it goes to the person or app you 
 
 - **Delete everything:** open "Privacy and help" in the app and tap "Delete names and settings", or delete the app. Highlights go with them; you can also delete each one by itself. Videos you saved to Photos stay there until you delete them.
 - **Delete your account:** open "You" in the app and choose to delete it. This removes your card and your sign-in from our service. Deleting the app alone does not delete the account.
+- **Take your photo off:** open "You" and tap "Your photo". It goes for everybody at once and is deleted from our service.
 - **See or correct your data:** change your card under "You", or write to us.
 - **Withdraw permission:** switch off the camera, location or Photos for Umpirji in the iPhone's Settings. You can still score by tapping.
 
