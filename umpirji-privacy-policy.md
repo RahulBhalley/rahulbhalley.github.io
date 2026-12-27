@@ -4,11 +4,11 @@ title: "Umpirji Privacy Policy"
 permalink: /umpirji-privacy-policy/
 ---
 
-**Last updated:** December 26, 2026
+**Last updated:** December 27, 2026
 
 Umpirji is an iPhone app by Rahul Bhalley that keeps the score in badminton, pickleball and box cricket.
 
-**Keeping score needs no account, and camera pictures are not uploaded unless you choose to send a clip.** If you choose to join with Apple or Google, we keep the few things listed under "If you join". There are no ads, and we do not track you or sell your data.
+**Keeping score needs no account, and camera pictures are not uploaded unless you choose to send a clip.** If you choose to join with Apple or Google, we keep the few things listed under "If you join". If you say yes, we also learn how the app is used, see "If you help make the app better". There are no ads, and we do not track you across other apps or sell your data.
 
 ## What stays on your iPhone
 
@@ -48,6 +48,23 @@ Joining is optional and only for people who are 18 or over. We then keep:
 
 **How long:** until you delete your account. Your card, rank, feedback, votes, chat messages, "Well played" and the clips you sent are then removed at once. Results of tournaments stay for the other players. A clip that somebody else sent keeps the name you played under, until it is taken down. Our copy of a clip's film is deleted 30 days after it was sent, which may take a day or two longer. Its names, score and hearts stay until somebody takes the clip down. The record behind a clip's number names no person and is kept. Google may need up to 180 days to remove sign-in details from its backups.
 
+## If you help make the app better
+
+After your second match the app asks once whether we may learn from how you use it. **Nothing below is collected unless you say yes**, and everything works the same if you say no.
+
+| What | Why | How long |
+|---|---|---|
+| Which screens and buttons are used, which sport and way of scoring, how many questions and undos a match had, and whether you have joined or have Umpirji Pro | To see where people get stuck | Details of events: 2 months. Details tied to the random number: up to 14 months after you last used the app. Totals that point to nobody are kept longer |
+| Phone model, iOS and app version, language, and a city worked out from your internet address | To know which phones and places to test for | The same |
+| Crash reports: where in the code the app stopped, with phone model, iOS version, free memory and storage | To fix crashes | 90 days |
+| A random number for this installation of the app | To tell one phone from another without knowing whose it is | Deleted from the app when you switch this off |
+
+This never contains video, photos, names, team names, messages, what you write to us, or your exact place. We do not connect it to your account, do not use the advertising identifier, and do not use it for ads.
+
+Google handles it for us with Google Analytics, Crashlytics and Remote Config, and may do so in the United States and other countries. Remote Config lets us change a few settings, or try two versions of a page, without a new version of the app.
+
+**Switch it off:** open "Privacy and help" or "You" and turn off the switch. Collecting stops, and reports not sent yet are deleted from your phone. What Google already has is deleted after the times above.
+
 ## Filming other people
 
 The camera sees everybody on court. Please tell them before you start, and ask a parent or guardian before filming children. The app asks before each match whether everybody is fine with highlights, and keeps none without a yes. If somebody in a clip wants it gone, please delete it.
@@ -56,7 +73,7 @@ Before you send clips, the app asks again whether everybody in them is fine with
 
 ## Sharing
 
-If you share a result, a highlight or a video, it goes to the person or app you choose, under their privacy policy.
+If you share a result, a highlight or a video, it goes to the person or app you choose, under their privacy policy. When you choose Instagram, the clip and your caption are handed to Instagram on your iPhone, with the number Meta gave our app.
 
 ## Your choices
 
@@ -67,7 +84,7 @@ If you share a result, a highlight or a video, it goes to the person or app you 
 
 ## Children
 
-Anybody can keep score without an account, and we then collect nothing. Joining is only for people who are 18 or over. If a child has joined, write to us and we will delete the account.
+Anybody can keep score without an account, and we then collect nothing unless you say yes to helping make the app better. Joining is only for people who are 18 or over. If a child has joined, write to us and we will delete the account.
 
 ## Changes and contact
 
