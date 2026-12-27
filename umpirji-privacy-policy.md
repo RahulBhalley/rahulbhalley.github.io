@@ -8,7 +8,7 @@ permalink: /umpirji-privacy-policy/
 
 Umpirji is an iPhone app by Rahul Bhalley that keeps the score in badminton, pickleball and box cricket.
 
-**Keeping score needs no account, and camera pictures are not uploaded unless you choose to send a clip.** If you choose to join with Apple or Google, we keep the few things listed under "If you join". If you say yes, we also learn how the app is used, see "If you help make the app better". There are no ads, and we do not track you across other apps or sell your data.
+**Keeping score needs no account, and camera pictures are not uploaded unless you choose to send a clip.** If you choose to join with Apple or Google, we keep the few things listed under "If you join". If you say yes, we also learn how the app is used, see "If you help make the app better". If you open the page of Umpirji Pro, a service that counts subscriptions takes part, see "Umpirji Pro". There are no ads, and we do not track you across other apps or sell your data.
 
 ## What stays on your iPhone
 
@@ -68,6 +68,20 @@ Google handles it for us with Google Analytics, Crashlytics and Remote Config, a
 
 **Switch it off:** open "Privacy and help" or "You" and turn off the switch. Collecting stops, and reports not sent yet are deleted from your phone. What Google already has is deleted after the times above.
 
+## Umpirji Pro
+
+Apple takes the payment. We never see your card, bank or Apple account.
+
+RevenueCat, Inc. in the United States keeps the record of subscriptions for us. It starts when you open the page of Umpirji Pro, or if you already have Pro, and not before.
+
+| What | Why |
+|---|---|
+| Which plan was bought, when, its price and country, and whether it was renewed, stopped or paid back | To know which plans people keep, and to help if a purchase goes wrong |
+| A random number, not connected to your Umpirji account | To tell one buyer from another without knowing who it is |
+| Technical details, such as the internet address, phone model, iOS and app version, language and country | So that the service works |
+
+We do not send it your name, email, teams or matches, and do not use it for ads. The record is kept until we delete it. To have yours deleted, write to us with the order number from Apple's receipt. RevenueCat describes how it works in [its own privacy policy](https://www.revenuecat.com/privacy).
+
 ## Filming other people
 
 The camera sees everybody on court. Please tell them before you start, and ask a parent or guardian before filming children. The app asks before each match whether everybody is fine with highlights, and keeps none without a yes. If somebody in a clip wants it gone, please delete it.
@@ -88,7 +102,7 @@ If you share a result, a highlight or a video, it goes to the person or app you 
 
 ## Children
 
-Anybody can keep score without an account, and we then collect nothing unless you say yes to helping make the app better. Joining is only for people who are 18 or over. If a child has joined, write to us and we will delete the account.
+Anybody can keep score without an account, and we then collect nothing unless you say yes to helping make the app better or open the page of Umpirji Pro. Joining is only for people who are 18 or over. If a child has joined, write to us and we will delete the account.
 
 ## Changes and contact
 
